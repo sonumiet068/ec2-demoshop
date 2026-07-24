@@ -1,0 +1,6 @@
+{
+  "name": "AUREUS - Digital Art & NFT Marketplace",
+  "description": "A luxury Web3 gallery and marketplace for fine digital art, rare generative collections, and curated drops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
